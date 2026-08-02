@@ -136,12 +136,13 @@ public class ScientificCalculator extends Calculator {
 
             // Exponential and other functions
             case "exp" -> Math.exp(operand);    // e raised to the power of operand
-            case "abs" -> Math.abs(operand);    // Absolute value (distance from zero); // no button yet
+            case "abs" -> Math.abs(operand);    // Absolute value (distance from zero);
+            case "square" -> Math.pow(operand, 2);
 
             // Special functions requiring custom implementation
             case "factorial" -> factorial(operand);  // n! = n × (n-1) × (n-2) × ... × 1
 
-            case "reciprocal" -> { // no button yet
+            case "reciprocal" -> {
                 // Reciprocal (1/x) with protection against division by zero
                 if (operand == 0) {
                     throw new ArithmeticException("Division by zero");
