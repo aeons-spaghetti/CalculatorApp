@@ -108,6 +108,12 @@ public class CalculatorController {
             piButton.setOnAction(e -> handlePiButton());
         }
 
+        // Set up Euler's number button
+        Button eButton = view.getButton("e");
+        if (eButton != null) {
+            eButton.setOnAction(e -> handleEButton());
+        }
+
         // Set up the Shift button
         Button clearButton = view.getButton("C");
         if (clearButton != null) {
@@ -167,7 +173,24 @@ public class CalculatorController {
 
         // Update what the user sees on the display
         updateDisplay();
+    }
 
+    private void handleEButton() {
+        // If we just displayed a result, clear the input
+        if (model.isResultDisplayed()) {
+            currentInput.setLength(0);
+            model.setResultDisplayed(false);
+        }
+
+        // If we were waiting for a new operand
+        if (waitingForOperand) {
+            waitingForOperand = false;
+        }
+
+        // Insert Euler's number
+        currentInput.append(Math.E);
+
+        updateDisplay();
     }
 
 
@@ -188,7 +211,6 @@ public class CalculatorController {
         setupScientificButton("^", "^");
 
         // New operators
-        setupScientificButton("e", "e");
         setupScientificButton("x²", "square");
         setupScientificButton("abs", "abs");
         setupScientificButton("1/x", "reciprocal");
