@@ -192,11 +192,11 @@ public class CalculatorView {
 
     // Helper methods for button classification
     private boolean isOperator(String text) {
-        return text.matches("[+\\-*/=^%]");
+        return text.matches("[+\\-*÷=^%]");
     }
 
     private boolean isScientific(String text) {
-        return text.matches("sin|cos|tan|ln|log|!|√");
+        return text.matches("sin|cos|tan|ln|log|!|√|e|x²|abs|1/x");
     }
 
     private boolean isNumber(String text) {
