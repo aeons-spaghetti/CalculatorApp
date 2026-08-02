@@ -186,6 +186,12 @@ public class CalculatorController {
         setupScientificButton("√", "sqrt");
         setupScientificButton("!", "factorial");
         setupScientificButton("^", "^");
+
+        // New operators
+        setupScientificButton("e", "e");
+        setupScientificButton("x²", "square");
+        setupScientificButton("abs", "abs");
+        setupScientificButton("1/x", "reciprocal");
     }
 
     /**
