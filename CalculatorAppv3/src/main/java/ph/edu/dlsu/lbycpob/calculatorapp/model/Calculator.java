@@ -236,7 +236,7 @@ public abstract class Calculator {
     }
 
     protected boolean isFunction(String token) {
-        return token.matches("sin|cos|tan|arcsin|arccos|arctan|log|ln|sqrt|cbrt|exp|abs|factorial");
+        return token.matches("sin|cos|tan|arcsin|arccos|arctan|log|ln|sqrt|cbrt|exp|abs|factorial|square|reciprocal");
     }
 
     // Add a separate method to check if token is a unary operator
