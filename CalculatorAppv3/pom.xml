@@ -56,7 +56,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                ph.edu.dlsu.lbycpei.calculatorapp/ph.edu.dlsu.lbycpei.calculatorapp.HelloApplication
+                                ph.edu.dlsu.lbycpob.calculatorapp/ph.edu.dlsu.lbycpob.calculatorapp.CalculatorApp
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>

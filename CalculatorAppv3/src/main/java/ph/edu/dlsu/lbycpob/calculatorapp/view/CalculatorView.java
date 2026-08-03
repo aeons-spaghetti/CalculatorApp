@@ -41,7 +41,7 @@ public class CalculatorView {
             {"π", "!", "√", "%"},
             {"+/-", "ln", "log", "^"},
             {"e", "x²", "abs", "1/x"},
-            {"7", "8", "9", "÷"},
+            {"7", "8", "9", "/"},
             {"4", "5", "6", "*"},
             {"1", "2", "3", "-"},
             {"0", ".", "=", "+"}
@@ -192,7 +192,7 @@ public class CalculatorView {
 
     // Helper methods for button classification
     private boolean isOperator(String text) {
-        return text.matches("[+\\-*÷=^%]");
+        return text.matches("[+\\-*/=^%]");
     }
 
     private boolean isScientific(String text) {
